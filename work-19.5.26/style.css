@@ -1,0 +1,18 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.card h2{
+    margin-top: 50px;
+
+}
+.card-text{
+    margin-bottom: 20px;
+}
+.card-img-overlay{
+    margin-top: 50px;
+}
+.b1{
+    margin-top: 200px;
+}
